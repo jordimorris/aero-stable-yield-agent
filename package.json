@@ -1,0 +1,27 @@
+{
+  "name": "aero-stable-yield-agent",
+  "version": "1.0.0",
+  "description": "Autonomous Base x402 Idle-USDC & Bluechip Slipstream LP Yield Agent powered by x402.aero.win",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "cycle:once": "tsx src/index.ts --once",
+    "cycle:daemon": "tsx src/index.ts --daemon",
+    "seed:bazaar": "tsx src/seedBazaar.ts",
+    "report": "tsx src/printReport.ts"
+  },
+  "dependencies": {
+    "@x402/core": "^2.35.0",
+    "@x402/evm": "^2.35.0",
+    "@x402/fetch": "^2.35.0",
+    "dotenv": "^16.4.7",
+    "viem": "^2.30.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}
